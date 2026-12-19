@@ -151,6 +151,56 @@ body {
   margin: 4px 0;
 }
 
+/* OCD Info Section */
+.ocd-info-section {
+  padding: 28px 14px 32px;
+  background-color: #FFFFFF;
+  border-top: 1.5px solid rgba(62, 33, 24, 0.08);
+  text-align: center;
+}
+
+.ocd-info-heading {
+  font-size: 1.38rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  background-color: var(--color-accent);
+  border-radius: 14px;
+  padding: 12px 16px;
+  border-bottom: 4px solid var(--color-primary);
+  box-shadow: 0 6px 16px rgba(176, 34, 90, 0.22);
+  line-height: 1.35;
+  margin-bottom: 16px;
+}
+
+.ocd-info-text {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--color-primary);
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.ocd-info-subtext {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.ocd-cycle-wrap {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1.5px solid rgba(62, 33, 24, 0.12);
+  box-shadow: 0 6px 16px rgba(62, 33, 24, 0.08);
+}
+
+.ocd-cycle-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 /* Product Section */
 .product-section {
   padding: 28px 16px 34px;
@@ -314,6 +364,11 @@ body {
   box-shadow: 0 8px 20px rgba(176, 34, 90, 0.2);
 }
 
+.aspect-card:nth-child(even) {
+  background-color: var(--color-primary);
+  box-shadow: 0 8px 20px rgba(62, 33, 24, 0.22);
+}
+
 .aspect-frame {
   position: relative;
   background-color: #FFFFFF;
@@ -345,8 +400,8 @@ body {
 }
 
 .aspect-text {
-  font-size: 0.92rem;
-  font-weight: 600;
+  font-size: 1.08rem;
+  font-weight: 700;
   color: #FFFFFF;
   line-height: 1.45;
 }
@@ -612,10 +667,10 @@ body {
 }
 
 .order-subtext {
-  font-size: 0.9rem;
+  font-size: 1.15rem;
+  font-weight: 800;
   color: var(--color-primary);
-  opacity: 0.85;
-  line-height: 1.5;
+  line-height: 1.45;
   margin-bottom: 20px;
 }
 
@@ -1279,6 +1334,32 @@ body {
   letter-spacing: 0.4px;
 }
 
+.problems-heading,
+.product-heading,
+.aspects-heading,
+.herbs-heading,
+.certs-heading,
+.reviews-heading,
+.faq-heading {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  background-color: var(--color-accent);
+  border-radius: 14px;
+  padding: 12px 16px;
+  border-bottom: 4px solid var(--color-primary);
+  box-shadow: 0 6px 16px rgba(176, 34, 90, 0.22);
+  line-height: 1.35;
+  text-align: center;
+}
+
+.problems-heading {
+  font-size: 1.05rem;
+}
+
+.herbs-heading {
+  border-bottom-color: var(--color-bg-light);
+}
   </style>
 </head>
 <body>
@@ -1335,9 +1416,22 @@ body {
       </div>
     </section>
 
+    <section class="ocd-info-section">
+      <h2 class="ocd-info-heading">आखिर OCD क्या होता है?</h2>
+      <p class="ocd-info-text">
+        OCD (Obsessive Compulsive Disorder) एक Mental Health Condition है, जिसमें बार-बार अनचाहे ख्याल आते हैं या कुछ काम दोहराने की बेचैनी महसूस होती है।
+      </p>
+      <p class="ocd-info-subtext">
+        आइए, एक आसान उदाहरण से समझते हैं कि OCD का Cycle कैसे चलता है।
+      </p>
+      <div class="ocd-cycle-wrap">
+        <img src="images/ocd-cycle.avif" alt="OCD का Cycle कैसे चलता है?" class="ocd-cycle-img" />
+      </div>
+    </section>
+
     <section class="product-section">
       <div class="product-header">
-        <h2 class="product-heading">मानसिक सुकून और बेहतर जीवन की ओर एक नई शुरुआत</h2>
+        <h2 class="product-heading">शांत मन और बेहतर Mental Health के लिए आपका आयुर्वेदिक साथी |</h2>
       </div>
 
       <div class="product-card">
@@ -1370,34 +1464,30 @@ body {
       <div class="aspects-list">
         <article class="aspect-card">
           <div class="aspect-frame">
-            <span class="aspect-badge">01 — Peace Amid Unwanted Thoughts</span>
             <img src="images/4.1.avif" alt="Mental Relaxation" class="aspect-img" />
           </div>
-          <p class="aspect-text">ManoShakti में मौजूद ब्राह्मी और शंखपुष्पी दिमाग़ की तेज़ रफ़्तार को शांत कर अनचाहे विचारों को थामने में मदद करती हैं।</p>
+          <p class="aspect-text">मन को शांत करने में सहायक</p>
         </article>
 
         <article class="aspect-card">
           <div class="aspect-frame">
-            <span class="aspect-badge">02 — Relief from Checking &amp; Washing Urges</span>
-            <img src="images/aspect2.avif" alt="Relief from Checking & Washing Urges" class="aspect-img" />
+            <img src="images/4.2.avif" alt="Relief from Checking & Washing Urges" class="aspect-img" />
           </div>
-          <p class="aspect-text">जटामांसी और तगर मन को अंदर से सुकून देकर बार-बार हाथ धोने या चेक करने की बेचैनी को कम करने में सहायक हैं।</p>
+          <p class="aspect-text">तनाव और बेचैनी कम करने में मदद</p>
         </article>
 
         <article class="aspect-card">
           <div class="aspect-frame">
-            <span class="aspect-badge">03 — Defense Against Stress &amp; Anxiety</span>
             <img src="images/4.3.avif" alt="Emotional Balance" class="aspect-img" />
           </div>
-          <p class="aspect-text">अश्वगंधा शरीर और मन के तनाव स्तर को संतुलित कर घबराहट और चिंता से निपटने की ताक़त देता है।</p>
+          <p class="aspect-text">बार-बार आने वाले विचारों की तीव्रता घटाने में सहायक</p>
         </article>
 
         <article class="aspect-card">
           <div class="aspect-frame">
-            <span class="aspect-badge">04 — Mental Health Support</span>
             <img src="images/4.4.avif" alt="Mental Health Support" class="aspect-img" />
           </div>
-          <p class="aspect-text">नियमित सेवन से एकाग्रता, बेहतर नींद और रोज़मर्रा के मानसिक संतुलन को बनाए रखने में सहयोग मिलता है।</p>
+          <p class="aspect-text">एकाग्रता, संतुलन और बेहतर दिनचर्या को सपोर्ट</p>
         </article>
       </div>
     </section>
@@ -1412,7 +1502,7 @@ body {
           </div>
           <div class="herb-content">
             <h3 class="herb-title">ज्योतिष्मती</h3>
-            <p class="herb-desc">आयुर्वेद में मानसिक थकान के समय स्मरण और ध्यान की दिनचर्या में प्रयोग की जाती है।</p>
+            <p class="herb-desc">आयुर्वेद में Mental Fatigue के दौरान Memory और Focus को सपोर्ट करने के लिए इसका इस्तेमाल किया जाता है।</p>
           </div>
         </article>
 
@@ -1422,7 +1512,7 @@ body {
           </div>
           <div class="herb-content">
             <h3 class="herb-title">कैमोमाइल</h3>
-            <p class="herb-desc">बेचैनी भरे पलों में मन को शांत करने वाली जड़ी-बूटी के रूप में जानी जाती है।</p>
+            <p class="herb-desc">Stress और बेचैनी के समय मन को शांत और Relax रखने के लिए जानी जाती है।</p>
           </div>
         </article>
 
@@ -1432,7 +1522,7 @@ body {
           </div>
           <div class="herb-content">
             <h3 class="herb-title">मंडूकपर्णी</h3>
-            <p class="herb-desc">मानसिक सतर्कता और मन को संतुलित रखने की पारंपरिक दिनचर्या में प्रयोग होती है।</p>
+            <p class="herb-desc">Mental Alertness और मन का Balance बनाए रखने के लिए आयुर्वेद में इसका इस्तेमाल किया जाता है।</p>
           </div>
         </article>
 
@@ -1442,7 +1532,7 @@ body {
           </div>
           <div class="herb-content">
             <h3 class="herb-title">तगर</h3>
-            <p class="herb-desc">मन की बेचैनी में सुकून और अच्छी नींद की दिनचर्या में प्रयोग की जाती है।</p>
+            <p class="herb-desc">मन की बेचैनी को शांत करने और बेहतर Sleep Routine को सपोर्ट करने के लिए पारंपरिक रूप से इस्तेमाल की जाती है।</p>
           </div>
         </article>
       </div>
@@ -1510,8 +1600,7 @@ body {
     <section class="order-section" id="order-now">
       <div class="order-card">
         <span class="order-badge">Order Now</span>
-        <h2 class="order-heading">बेहतर मानसिक स्वास्थ्य की ओर आज ही पहला कदम बढ़ाएँ</h2>
-        <p class="order-subtext">अपनी जानकारी दर्ज करें और Product से जुड़ी विस्तृत जानकारी प्राप्त करें।</p>
+        <p class="order-subtext">अपनी Details भरें और Product के बारे में पूरी जानकारी पाएं।</p>
 
         <form class="order-form" id="orderForm" autocomplete="off">
           <div class="form-group">
