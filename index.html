@@ -85,7 +85,7 @@ body {
 .pin-card {
   position: relative;
   width: 100%;
-  max-width: 340px;
+  max-width: 380px;
   background-color: #FFFFFF;
   border: 1.5px solid rgba(176, 34, 90, 0.18);
   border-radius: 16px;
@@ -132,6 +132,7 @@ body {
 }
 
 .pin-img-wrap {
+  position: relative;
   width: 100%;
   border-radius: 10px;
   overflow: hidden;
@@ -142,6 +143,54 @@ body {
   display: block;
   width: 100%;
   height: auto;
+}
+
+.pin-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+  border-radius: 10px;
+  background-color: #000000;
+  object-fit: contain;
+}
+
+.video-play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  padding: 0;
+  transform: translate(-50%, -50%);
+  border: 0;
+  border-radius: 50%;
+  background: rgba(30, 18, 20, 0.72);
+  cursor: pointer;
+}
+
+.video-play-button:focus-visible {
+  outline: 3px solid #FFFFFF;
+  outline-offset: 3px;
+}
+
+.video-play-icon {
+  width: 0;
+  height: 0;
+  margin-left: 4px;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-left: 12px solid #FFFFFF;
+}
+
+.video-play-button.is-playing .video-play-icon {
+  width: 14px;
+  height: 16px;
+  margin-left: 0;
+  border: 0;
+  background: linear-gradient(to right, #FFFFFF 0 4px, transparent 4px 10px, #FFFFFF 10px 14px);
 }
 
 .pin-connector {
@@ -1377,7 +1426,13 @@ body {
           <span class="pin-num">01</span>
           <p class="pin-text">बार-बार हाथ धोने या सफाई करने की बेचैनी।</p>
           <div class="pin-img-wrap">
-            <img src="images/2.1.avif" alt="बार-बार हाथ धोने या सफाई करने की मजबूरी" class="pin-img" />
+            <video class="pin-video" preload="metadata" playsinline>
+              <source src="images/p1.mp4" type="video/mp4" />
+              आपका ब्राउज़र वीडियो चलाने में समर्थ नहीं है।
+            </video>
+            <button type="button" class="video-play-button" aria-label="वीडियो चलाएँ">
+              <span class="video-play-icon" aria-hidden="true"></span>
+            </button>
           </div>
         </article>
 
@@ -1388,7 +1443,13 @@ body {
           <span class="pin-num">02</span>
           <p class="pin-text">हर चीज़ "Perfect" रखने या करने की बेचैनी।</p>
           <div class="pin-img-wrap">
-            <img src="images/2.2.avif" alt="बार-बार साफ़-सफ़ाई करना" class="pin-img" />
+            <video class="pin-video" preload="metadata" playsinline>
+              <source src="images/p2.mp4" type="video/mp4" />
+              आपका ब्राउज़र वीडियो चलाने में समर्थ नहीं है।
+            </video>
+            <button type="button" class="video-play-button" aria-label="वीडियो चलाएँ">
+              <span class="video-play-icon" aria-hidden="true"></span>
+            </button>
           </div>
         </article>
 
@@ -1399,7 +1460,13 @@ body {
           <span class="pin-num">03</span>
           <p class="pin-text">बार-बार साफ़-सफ़ाई करने की बेचैनी।</p>
           <div class="pin-img-wrap">
-            <img src="images/2..3.avif" alt="हर चीज़ Perfect रखने या करने की बेचैनी" class="pin-img" />
+            <video class="pin-video" preload="metadata" playsinline>
+              <source src="images/p3.mp4" type="video/mp4" />
+              आपका ब्राउज़र वीडियो चलाने में समर्थ नहीं है।
+            </video>
+            <button type="button" class="video-play-button" aria-label="वीडियो चलाएँ">
+              <span class="video-play-icon" aria-hidden="true"></span>
+            </button>
           </div>
         </article>
 
@@ -1410,7 +1477,13 @@ body {
           <span class="pin-num">04</span>
           <p class="pin-text">एक ही प्रश्न को बार-बार पूछने की बेचैनी |</p>
           <div class="pin-img-wrap">
-            <img src="images/2.4.avif" alt="घंटों का समय इन्हीं आदतों में निकल जाना" class="pin-img" />
+            <video class="pin-video" preload="metadata" playsinline>
+              <source src="images/p4.mp4" type="video/mp4" />
+              आपका ब्राउज़र वीडियो चलाने में समर्थ नहीं है।
+            </video>
+            <button type="button" class="video-play-button" aria-label="वीडियो चलाएँ">
+              <span class="video-play-icon" aria-hidden="true"></span>
+            </button>
           </div>
         </article>
       </div>
@@ -1880,6 +1953,34 @@ if (orderForm) {
     window.location.href = "thank-you.html";
   });
 }
+
+document.querySelectorAll(".pin-img-wrap").forEach((wrap) => {
+  const video = wrap.querySelector(".pin-video");
+  const playButton = wrap.querySelector(".video-play-button");
+  if (!video || !playButton) return;
+
+  const syncPlayButton = () => {
+    const isPlaying = !video.paused && !video.ended;
+    playButton.classList.toggle("is-playing", isPlaying);
+    playButton.setAttribute("aria-label", isPlaying ? "वीडियो रोकें" : "वीडियो चलाएँ");
+  };
+
+  const togglePlayback = () => {
+    if (video.paused || video.ended) {
+      video.play().catch((error) => {
+        console.error("Unable to play video:", error);
+      });
+    } else {
+      video.pause();
+    }
+  };
+
+  playButton.addEventListener("click", togglePlayback);
+  video.addEventListener("click", togglePlayback);
+  video.addEventListener("play", syncPlayButton);
+  video.addEventListener("pause", syncPlayButton);
+  video.addEventListener("ended", syncPlayButton);
+});
 
 // Policy Modals
 document.querySelectorAll("[data-modal]").forEach((btn) => {
