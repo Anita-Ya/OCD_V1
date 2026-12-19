@@ -58,7 +58,7 @@ body {
 }
 
 .problems-heading {
-  font-size: 1.08rem;
+  font-size: 1.12rem;
   font-weight: 800;
   color: var(--color-primary);
   text-align: center;
@@ -176,10 +176,10 @@ body {
 }
 
 .product-heading {
-  font-size: 1.25rem;
+  font-size: 1.38rem;
   font-weight: 800;
   color: var(--color-primary);
-  line-height: 1.4;
+  line-height: 1.35;
 }
 
 .product-card {
@@ -250,7 +250,8 @@ body {
 }
 
 .product-desc {
-  font-size: 0.96rem;
+  font-size: 1.1rem;
+  font-weight: 500;
   color: var(--color-primary);
   line-height: 1.6;
   margin-bottom: 16px;
@@ -267,9 +268,9 @@ body {
 .feature-pill {
   background-color: var(--color-primary);
   color: #FFFFFF;
-  font-size: 0.85rem;
+  font-size: 0.98rem;
   font-weight: 700;
-  padding: 7px 14px;
+  padding: 9px 18px;
   border-radius: 999px;
 }
 
@@ -287,13 +288,16 @@ body {
   background-color: var(--color-bg-light);
 }
 
+.aspects-header-banner {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
 .aspects-heading {
-  font-size: 1.18rem;
+  font-size: 1.38rem;
   font-weight: 800;
   color: var(--color-primary);
-  text-align: center;
   line-height: 1.35;
-  margin-bottom: 20px;
 }
 
 .aspects-list {
@@ -303,91 +307,48 @@ body {
 }
 
 .aspect-card {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 16px 14px;
-  color: #FFFFFF;
-  box-shadow: 0 8px 18px rgba(62, 33, 24, 0.14);
-}
-
-.aspect-card--accent {
   background-color: var(--color-accent);
-  border-radius: 16px 38px 38px 16px;
+  border-radius: 18px;
+  padding: 22px 14px 16px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(176, 34, 90, 0.2);
 }
 
-.aspect-card--primary {
-  background-color: var(--color-primary);
-  border-radius: 38px 16px 16px 38px;
-}
-
-.aspect-card--accent::after,
-.aspect-card--primary::after {
-  content: "";
-  position: absolute;
-  bottom: -8px;
-  width: 0;
-  height: 0;
-  border-left: 8px solid transparent;
-  border-right: 8px solid transparent;
-}
-
-.aspect-card--accent::after {
-  right: 48px;
-  border-top: 9px solid var(--color-accent);
-}
-
-.aspect-card--primary::after {
-  left: 48px;
-  border-top: 9px solid var(--color-primary);
-}
-
-.aspect-content {
-  flex: 1;
-  min-width: 0;
+.aspect-frame {
+  position: relative;
+  background-color: #FFFFFF;
+  border-radius: 14px;
+  padding: 22px 10px 10px;
+  margin-bottom: 12px;
 }
 
 .aspect-badge {
-  display: inline-block;
-  background-color: rgba(255, 255, 255, 0.2);
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--color-primary);
   color: #FFFFFF;
-  font-size: 0.68rem;
+  font-size: 0.84rem;
   font-weight: 800;
-  padding: 4px 10px;
-  border-radius: 999px;
-  margin-bottom: 8px;
-  letter-spacing: 0.1px;
+  padding: 6px 16px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(62, 33, 24, 0.25);
   white-space: nowrap;
-}
-
-.aspect-text {
-  font-size: 0.92rem;
-  line-height: 1.45;
-  color: #FFFFFF;
-}
-
-.aspect-img-wrap {
-  flex-shrink: 0;
-  width: 112px;
-  height: 112px;
-  border-radius: 50%;
-  overflow: hidden;
-  border: 3px solid #FFFFFF;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
 
 .aspect-img {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
+  height: auto;
+  border-radius: 10px;
 }
 
-.aspect-img--left {
-  object-position: left top;
+.aspect-text {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  line-height: 1.45;
 }
 
 /* Herbs Section */
@@ -397,10 +358,11 @@ body {
 }
 
 .herbs-heading {
-  font-size: 1.3rem;
+  font-size: 1.38rem;
   font-weight: 800;
   color: var(--color-bg-light);
   text-align: center;
+  line-height: 1.35;
   margin-bottom: 22px;
 }
 
@@ -568,7 +530,7 @@ body {
 }
 
 .certs-heading {
-  font-size: 1.22rem;
+  font-size: 1.38rem;
   font-weight: 800;
   color: var(--color-primary);
   margin-bottom: 20px;
@@ -642,10 +604,10 @@ body {
 }
 
 .order-heading {
-  font-size: 1.2rem;
+  font-size: 1.38rem;
   font-weight: 800;
   color: var(--color-primary);
-  line-height: 1.4;
+  line-height: 1.35;
   margin-bottom: 8px;
 }
 
@@ -728,10 +690,11 @@ body {
 }
 
 .reviews-heading {
-  font-size: 1.25rem;
+  font-size: 1.38rem;
   font-weight: 800;
   color: var(--color-primary);
   text-align: center;
+  line-height: 1.35;
   margin-bottom: 20px;
 }
 
@@ -1115,10 +1078,11 @@ body {
 }
 
 .faq-heading {
-  font-size: 1.2rem;
+  font-size: 1.38rem;
   font-weight: 800;
   color: var(--color-primary);
   text-align: center;
+  line-height: 1.35;
   margin-bottom: 18px;
 }
 
@@ -1330,7 +1294,7 @@ body {
         <article class="pin-card pin-card--left">
           <span class="pin-dot" aria-hidden="true"></span>
           <span class="pin-num">01</span>
-          <p class="pin-text">बार-बार हाथ धोने या सफाई करने की मजबूरी।</p>
+          <p class="pin-text">बार-बार हाथ धोने या सफाई करने की बेचैनी।</p>
           <div class="pin-img-wrap">
             <img src="images/2.1.avif" alt="बार-बार हाथ धोने या सफाई करने की मजबूरी" class="pin-img" />
           </div>
@@ -1343,7 +1307,7 @@ body {
           <span class="pin-num">02</span>
           <p class="pin-text">हर चीज़ "Perfect" रखने या करने की बेचैनी।</p>
           <div class="pin-img-wrap">
-            <img src="images/2.2.png" alt="बार-बार साफ़-सफ़ाई करना" class="pin-img" />
+            <img src="images/2.2.avif" alt="बार-बार साफ़-सफ़ाई करना" class="pin-img" />
           </div>
         </article>
 
@@ -1352,9 +1316,9 @@ body {
         <article class="pin-card pin-card--left">
           <span class="pin-dot" aria-hidden="true"></span>
           <span class="pin-num">03</span>
-          <p class="pin-text">बार-बार साफ़-सफ़ाई करना।</p>
+          <p class="pin-text">बार-बार साफ़-सफ़ाई करने की बेचैनी।</p>
           <div class="pin-img-wrap">
-            <img src="images/2..3.jpeg" alt="हर चीज़ Perfect रखने या करने की बेचैनी" class="pin-img" />
+            <img src="images/2..3.avif" alt="हर चीज़ Perfect रखने या करने की बेचैनी" class="pin-img" />
           </div>
         </article>
 
@@ -1363,9 +1327,9 @@ body {
         <article class="pin-card pin-card--right">
           <span class="pin-dot" aria-hidden="true"></span>
           <span class="pin-num">04</span>
-          <p class="pin-text">घंटों का समय इन्हीं आदतों में निकल जाना।</p>
+          <p class="pin-text">एक ही प्रश्न को बार-बार पूछने की बेचैनी |</p>
           <div class="pin-img-wrap">
-            <img src="images/2.4.jpg" alt="घंटों का समय इन्हीं आदतों में निकल जाना" class="pin-img" />
+            <img src="images/2.4.avif" alt="घंटों का समय इन्हीं आदतों में निकल जाना" class="pin-img" />
           </div>
         </article>
       </div>
@@ -1382,7 +1346,7 @@ body {
         </div>
 
         <div class="product-circle-wrap">
-          <img src="images/product.jpeg" alt="Ayurvedic Herbal Powder" class="product-circle-img" />
+          <img src="images/product (1).avif" alt="Ayurvedic Herbal Powder" class="product-circle-img" />
         </div>
 
         <p class="product-desc">
@@ -1399,47 +1363,41 @@ body {
     </section>
 
     <section class="aspects-section">
-      <h2 class="aspects-heading">OCD को मैनेज करने के चार महत्वपूर्ण पहलू</h2>
+      <div class="aspects-header-banner">
+        <h2 class="aspects-heading">ManoShakti कैसे काम करता है?</h2>
+      </div>
 
       <div class="aspects-list">
-        <article class="aspect-card aspect-card--accent">
-          <div class="aspect-content">
+        <article class="aspect-card">
+          <div class="aspect-frame">
             <span class="aspect-badge">01 — Peace Amid Unwanted Thoughts</span>
-            <p class="aspect-text">वही विचार बार-बार लौट आते हैं? ब्राह्मी और शंखपुष्पी मन को ठहराव देने में सहायक हैं।</p>
-          </div>
-          <div class="aspect-img-wrap">
             <img src="images/4.1.avif" alt="Mental Relaxation" class="aspect-img" />
           </div>
+          <p class="aspect-text">ManoShakti में मौजूद ब्राह्मी और शंखपुष्पी दिमाग़ की तेज़ रफ़्तार को शांत कर अनचाहे विचारों को थामने में मदद करती हैं।</p>
         </article>
 
-        <article class="aspect-card aspect-card--primary">
-          <div class="aspect-content">
+        <article class="aspect-card">
+          <div class="aspect-frame">
             <span class="aspect-badge">02 — Relief from Checking &amp; Washing Urges</span>
-            <p class="aspect-text">हाथ धोने के बाद भी लगता है कि गंदे हैं? जटामांसी और तगर इस बेचैनी में मन को सुकून देने में मदद करती हैं।</p>
+            <img src="images/aspect2.avif" alt="Relief from Checking & Washing Urges" class="aspect-img" />
           </div>
-          <div class="aspect-img-wrap">
-            <img src="images/aspect2.jpg" alt="Relief from Checking & Washing Urges" class="aspect-img" />
-          </div>
+          <p class="aspect-text">जटामांसी और तगर मन को अंदर से सुकून देकर बार-बार हाथ धोने या चेक करने की बेचैनी को कम करने में सहायक हैं।</p>
         </article>
 
-        <article class="aspect-card aspect-card--accent">
-          <div class="aspect-content">
+        <article class="aspect-card">
+          <div class="aspect-frame">
             <span class="aspect-badge">03 — Defense Against Stress &amp; Anxiety</span>
-            <p class="aspect-text">तनाव बढ़ता है तो बेचैनी भी बढ़ती है। अश्वगंधा शरीर और मन को तनाव से निपटने की ताक़त देता है।</p>
+            <img src="images/4.3.avif" alt="Emotional Balance" class="aspect-img" />
           </div>
-          <div class="aspect-img-wrap">
-            <img src="images/4.3.jpg" alt="Emotional Balance" class="aspect-img" />
-          </div>
+          <p class="aspect-text">अश्वगंधा शरीर और मन के तनाव स्तर को संतुलित कर घबराहट और चिंता से निपटने की ताक़त देता है।</p>
         </article>
 
-        <article class="aspect-card aspect-card--primary">
-          <div class="aspect-content">
+        <article class="aspect-card">
+          <div class="aspect-frame">
             <span class="aspect-badge">04 — Mental Health Support</span>
-            <p class="aspect-text">डर, संदेह और मानसिक उलझनों को बेहतर तरीके से संभालने में सहयोग।</p>
+            <img src="images/4.4.avif" alt="Mental Health Support" class="aspect-img" />
           </div>
-          <div class="aspect-img-wrap">
-            <img src="images/4.4.jpg" alt="Mental Health Support" class="aspect-img" />
-          </div>
+          <p class="aspect-text">नियमित सेवन से एकाग्रता, बेहतर नींद और रोज़मर्रा के मानसिक संतुलन को बनाए रखने में सहयोग मिलता है।</p>
         </article>
       </div>
     </section>
@@ -1450,11 +1408,11 @@ body {
       <div class="herbs-list">
         <article class="herb-card">
           <div class="herb-img-wrap">
-            <img src="images/5.1.jpg" alt="ब्राह्मी" class="herb-img" />
+            <img src="images/5.1.avif" alt="ब्राह्मी" class="herb-img" />
           </div>
           <div class="herb-content">
             <h3 class="herb-title">ब्राह्मी</h3>
-            <p class="herb-desc">याददाश्त, एकाग्रता और मानसिक स्पष्टता बढ़ाने में सहायक, दिमाग़ को शांत रखती है</p>
+            <p class="herb-desc">याददाश्त, एकाग्रता और मानसिक स्पष्टता बढ़ाने में सहायक, दिमाग़ को शांत रखती है।</p>
           </div>
         </article>
 
@@ -1464,7 +1422,7 @@ body {
           </div>
           <div class="herb-content">
             <h3 class="herb-title">शंखपुष्पी</h3>
-            <p class="herb-desc">मेध्य (ब्रेन टॉनिक), बेचैनी और ओवरथिंकिंग में सहायक</p>
+            <p class="herb-desc">मेध्य (ब्रेन टॉनिक), बेचैनी और ओवरथिंकिंग में सहायक।</p>
           </div>
         </article>
 
@@ -1474,7 +1432,7 @@ body {
           </div>
           <div class="herb-content">
             <h3 class="herb-title">अश्वगंधा</h3>
-            <p class="herb-desc">तनाव और चिंता कम करने वाला एडाप्टोजेन, नींद सुधारने में मददगार</p>
+            <p class="herb-desc">तनाव और चिंता कम करने वाला एडाप्टोजेन, नींद सुधारने में मददगार।</p>
           </div>
         </article>
 
@@ -1484,7 +1442,7 @@ body {
           </div>
           <div class="herb-content">
             <h3 class="herb-title">जटामांसी</h3>
-            <p class="herb-desc">मन को शांत करती है, नींद और मानसिक तनाव में सहायक</p>
+            <p class="herb-desc">मन को शांत करती है, नींद और मानसिक तनाव में सहायक।</p>
           </div>
         </article>
       </div>
@@ -1492,7 +1450,7 @@ body {
 
     <section class="expert-section">
       <div class="expert-header">
-        <span class="expert-badge">Our Expert</span>
+        <span class="expert-badge">Expert</span>
       </div>
 
       <div class="expert-card">
@@ -1500,7 +1458,7 @@ body {
           <img src="images/doctor.avif" alt="Dr. Suhail Siddiqui" class="expert-full-img" />
           <div class="expert-overlay">
             <div class="expert-overlay-left">
-              <h3 class="expert-name">Dr. Suhail Siddiqui</h3>
+              <h3 class="expert-name">Dr. Rajesh Verma</h3>
               <p class="expert-qual">BAMS</p>
             </div>
             <span class="expert-cert">Certified</span>
@@ -1608,13 +1566,13 @@ body {
             “मुझे बार-बार हाथ धोने और हर चीज़ को चेक करने की आदत से बहुत तनाव रहता था। ManoShakti को अपनी रोज़ाना की दिनचर्या में शामिल करने के बाद <strong>मन काफी शांत रहने लगा है और बेचैनी पहले से बहुत कम हो गई है।</strong>”
           </p>
           <div class="review-photo-wrap">
-            <img src="images/review1.png" alt="Customer Review Photo" class="review-photo" />
+            <img src="images/review1.avif" alt="Customer Review Photo" class="review-photo" />
           </div>
         </article>
 
         <article class="review-card">
           <div class="review-top">
-            <img src="images/r2.jpg" alt="रोहित शर्मा" class="review-avatar" />
+            <img src="images/r2.avif" alt="रोहित शर्मा" class="review-avatar" />
             <div class="review-meta">
               <h3 class="review-name">रोहित शर्मा</h3>
               <p class="review-city">📍 जयपुर, राजस्थान</p>
@@ -1625,7 +1583,7 @@ body {
             “लगातार ओवरथिंकिंग और मानसिक थकान की वजह से रात को नींद नहीं आती थी। <strong>अब दिमाग़ हल्का महसूस होता है और नींद भी अच्छी आने लगी है।</strong> यह 100% हर्बल है, इसलिए रोज़ाना लेने में कोई परेशानी नहीं।”
           </p>
           <div class="review-photo-wrap">
-            <img src="images/review.png" alt="Customer Review Photo" class="review-photo" />
+            <img src="images/review.avif" alt="Customer Review Photo" class="review-photo" />
           </div>
         </article>
 
@@ -1642,7 +1600,7 @@ body {
             “हर काम को परफेक्ट करने के चक्कर में घंटों बर्बाद हो जाते थे और बहुत घबराहट होती थी। <strong>ManoShakti से एकाग्रता बेहतर हुई है और मन में एक सुकून सा महसूस होता है।</strong>”
           </p>
           <div class="review-photo-wrap">
-            <img src="images/review2.png" alt="Customer Review Photo" class="review-photo" />
+            <img src="images/review2.avif" alt="Customer Review Photo" class="review-photo" />
           </div>
         </article>
 
@@ -1659,7 +1617,7 @@ body {
             “मन में बार-बार आने वाले विचारों की वजह से काम पर ध्यान नहीं लग पाता था। <strong>नियमित उपयोग से मानसिक स्पष्टता बढ़ी है और दिनचर्या पहले से काफी बेहतर हो गई है।</strong>”
           </p>
           <div class="review-photo-wrap">
-            <img src="images/review4.png" alt="Customer Review Photo" class="review-photo" />
+            <img src="images/review4.avif" alt="Customer Review Photo" class="review-photo" />
           </div>
         </article>
       </div>
